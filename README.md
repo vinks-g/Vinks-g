@@ -1,6 +1,7 @@
 ## Hi there 👋
 
 
+
 <div align="center">
 
 # `vinks-g` <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="Waving hand" />
@@ -32,7 +33,9 @@
 
 ## `01 // ABOUT`
 
-I'm a developer interested in building reliable, user-focused web applications that solve practical problems. My work brings together frontend experiences, backend logic, databases, and integrations to turn real-world ideas into useful digital products.
+I'm a developer interested in building reliable, user-focused web applications that solve practical problems.
+
+My work brings together frontend experiences, backend logic, databases, APIs, and third-party integrations to turn real-world ideas into useful digital products.
 
 I enjoy learning by building — understanding how each part of an application works, connecting the pieces, and improving the result through testing and iteration.
 
@@ -41,8 +44,8 @@ I enjoy learning by building — understanding how each part of an application w
 - **Backend:** Node.js, Express.js, REST APIs
 - **Database:** MongoDB and Mongoose
 - **Frontend:** HTML, CSS, JavaScript
-- **Currently exploring:** TypeScript, React, Next.js, PostgreSQL, and scalable application architecture
-- **Based in:** Kenya
+- **Currently exploring:** TypeScript, React, Next.js, Python, PostgreSQL and scalable application architecture
+- **Location:** Kenya
 
 ---
 
@@ -64,6 +67,16 @@ I enjoy learning by building — understanding how each part of an application w
 
 </div>
 
+### Integrations & Services
+
+<p>
+  <img src="https://img.shields.io/badge/M--Pesa-00A650?style=flat-square&logo=safaricom&logoColor=white" alt="M-Pesa" />
+  <img src="https://img.shields.io/badge/Africa's_Talking-FF6B35?style=flat-square" alt="Africa's Talking" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
+
 ---
 
 ## `03 // FEATURED PROJECT`
@@ -72,7 +85,7 @@ I enjoy learning by building — understanding how each part of an application w
 
 ### 🔧 Repair Booking System
 
-**A web platform for electronics repair services**
+**A web-based repair booking and management platform**
 
 <a href="https://github.com/vinks-g/repair-booking-system">
   <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source code" />
@@ -80,64 +93,143 @@ I enjoy learning by building — understanding how each part of an application w
 
 </div>
 
-A web application developed for **Vinton Solutions** to give customers a clearer way to explore repair services and connect with the business.
+Developed for **Vinton Solutions**, this application provides a digital platform for managing electronics repair services and customer bookings.
 
-The project brings together a customer-facing website and a Node.js backend, with MongoDB used for data storage.
+### Key Features
 
-#### What the project includes
+- **Customer booking:** Customers can submit repair requests online.
+- **Booking management:** Administrators can manage bookings and track repair progress.
+- **Technician dashboard:** Technicians can view and update their assigned jobs.
+- **Status tracking:** Customers can check repair progress using their booking reference.
+- **SMS notifications:** Automated customer notifications using Africa's Talking.
+- **M-Pesa integration:** Payment workflow with STK Push functionality.
+- **Admin dashboard:** Booking statistics, management tools and CSV exports.
+- **Authentication:** Role-based access for administrators and technicians.
 
-- **Service presentation** — homepage and service sections designed to communicate available repair services.
-- **Customer contact** — contact information and social links to make enquiries easier.
-- **Interactive interface** — services slider and FAQ accordion.
-- **Backend foundation** — Express server and application routes.
-- **Database connection** — MongoDB Atlas integration using Mongoose.
-- **Payment workflow groundwork** — M-Pesa-related routes and service logic.
-
-#### Technologies used
+### Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 </p>
 
-#### Architecture overview
+### Architecture Overview
 
 ```text
-Customer
-   │
-   ▼
-Frontend — HTML / CSS / JavaScript
-   │
-   ▼
-Node.js + Express.js
-   │
-   ├── Application routes
-   ├── Repair / booking workflows
-   └── M-Pesa-related service routes
-   │
-   ▼
-MongoDB Atlas
-      Mongoose
+             CUSTOMER
+                 |
+                 v
+       FRONTEND INTERFACE
+       HTML / CSS / JavaScript
+                 |
+                 v
+          NODE.JS + EXPRESS
+                 |
+       +---------+---------+
+       |         |         |
+       v         v         v
+    Booking   Admin    Technician
+    Routes   Routes    Routes
+       |         |         |
+       +---------+---------+
+                 |
+                 v
+             MONGODB
+                 |
+       +---------+---------+
+       |                   |
+       v                   v
+  Africa's Talking     M-Pesa API
+       SMS              Payments
 ```
 
 ---
 
-## `04 // WHAT I'M WORKING TOWARDS`
+## `04 // OTHER PROJECTS`
 
-- Building full-stack applications from idea to deployment.
-- Improving API design, authentication, validation, and error handling.
-- Writing maintainable and reusable code.
-- Learning database modelling and application architecture.
-- Creating software that helps businesses manage real workflows.
+### 🏠 Kaa Poa — Rental Marketplace
+
+**A property rental platform connecting tenants and landlords.**
+
+Currently exploring a scalable property marketplace designed initially for the Kenyan market, with potential for expansion across Africa.
+
+**Planned capabilities:**
+- Property listings and image galleries.
+- Location-based property discovery.
+- Interactive maps.
+- Landlord and tenant accounts.
+- Property management and approval workflows.
+- Favorites and direct enquiries.
+
+**Technologies:** Next.js · Supabase · PostgreSQL · Google Maps
 
 ---
 
-## `05 // GITHUB ACTIVITY`
+### 📊 Deriv Market Monitoring Dashboard
+
+**A real-time market monitoring and analysis application.**
+
+An experimental project exploring real-time market data, digit analysis and automated monitoring logic.
+
+**Key areas:**
+- WebSocket-based market data connections.
+- Live tick monitoring.
+- Digit distribution and ranking.
+- Market analysis dashboards.
+- Automated monitoring and reconnection logic.
+
+**Technologies:** JavaScript · Node.js · WebSockets · MongoDB
+
+---
+
+## `05 // WHAT I CAN BUILD`
+
+I enjoy developing practical software solutions that help businesses and individuals work more efficiently.
+
+- Business websites and web applications.
+- Booking and appointment management systems.
+- Admin dashboards and business management tools.
+- REST APIs and database-driven applications.
+- M-Pesa payment and SMS integrations.
+- Real-time monitoring and data dashboards.
+- Custom software solutions for business workflows.
+
+---
+
+## `06 // CURRENTLY LEARNING`
+
+I'm continuously expanding my technical knowledge and improving my ability to build scalable applications.
+
+- TypeScript and modern JavaScript.
+- React and Next.js.
+- Python and backend automation.
+- PostgreSQL and advanced database design.
+- Authentication and application security.
+- Software architecture and scalability.
+- API development and system integrations.
+
+---
+
+## `07 // DEVELOPMENT PHILOSOPHY`
+
+I believe the best way to learn software development is by building real applications.
+
+My approach is centered around:
+
+- **Problem-solving:** Understand the problem before writing code.
+- **Practical engineering:** Build solutions that serve actual needs.
+- **Continuous learning:** Explore new tools and improve existing skills.
+- **Maintainability:** Write structured, understandable and reusable code.
+- **Iteration:** Test, debug, improve and keep building.
+
+---
+
+## `08 // GITHUB ACTIVITY`
 
 <div align="center">
 
@@ -153,7 +245,7 @@ MongoDB Atlas
 
 ---
 
-## `06 // CONNECT`
+## `09 // CONNECT`
 
 <div align="center">
 
@@ -161,11 +253,11 @@ MongoDB Atlas
   <img src="https://img.shields.io/badge/GitHub-vinks--g-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
 </a>
 
-<!-- Add your LinkedIn and professional email when ready. -->
+<!-- Add LinkedIn, professional email and portfolio links when available. -->
 
 ### `Build. Learn. Improve. Repeat.`
 
-*Interested in practical technology, meaningful projects, and continuous growth.*
+*Turning ideas into practical software, one project at a time.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=120&section=footer" width="100%" alt="Blue gradient footer banner" />
 
