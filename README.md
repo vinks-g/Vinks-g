@@ -15,7 +15,7 @@ Full-Stack Developer · Web Applications · Business Solutions
   <a href="https://github.com/vinks-g/repair-booking-system">
     <img src="https://img.shields.io/badge/Featured_Project-Repair_Booking_System-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Featured project" />
   </a>
-</p></div>01 // ABOUT
+</p> About</div>
 I'm a developer interested in building reliable, user-focused web applications that solve practical problems. My work brings together frontend experiences, backend logic, databases, and integrations to turn real-world ideas into useful digital products.
 
 I enjoy learning by building — understanding how each part of an application works, connecting the pieces, and improving the result through testing and iteration.
